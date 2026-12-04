@@ -15,7 +15,7 @@ export function AppDownloadLinks(props: AppDownloadLinksProps) {
 
   if (links.length === 0) {
     return (
-      <p className="mb-0 mt-auto pt-4 text-xs text-grey">
+      <p className="mb-0 mt-auto pt-4 text-xs text-soft-beige">
         الروابط الرسمية لم تُضف بعد.
       </p>
     );
@@ -26,7 +26,7 @@ export function AppDownloadLinks(props: AppDownloadLinksProps) {
       {links.map((link) => (
         <li key={link.field}>
           <a
-            className="inline-flex min-h-10 items-center rounded-pill border border-light px-3 text-xs font-bold text-navy transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-gold"
+            className="inline-flex min-h-10 items-center rounded-md border border-border-gold/60 px-3 text-xs font-bold text-foreground transition-colors hover:border-primary hover:bg-surface focus-visible:outline-2 focus-visible:outline-primary"
             href={props.links?.[link.field]}
             target="_blank"
             rel="noopener noreferrer"

@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { AboutContent } from "@/app/about/components/AboutContent";
 import { PageIntro } from "@/components/common/PageIntro";
-import { company } from "@/help_data/company/company.data";
 
 export const metadata: Metadata = {
   title: "من نحن",
-  description: "تعرّف على قصة LUMA Life ورسالتها ورؤيتها وقيمها.",
+  description: "تعرّف على قصة صَحِيفَة ورسالتها ورؤيتها وقيمها.",
 };
 
 export default function AboutPage() {
@@ -14,7 +13,7 @@ export default function AboutPage() {
       <PageIntro
         eyebrow="من نحن"
         title="حياة أكثر اتزاناً، تبدأ بخطوة."
-        description="LUMA Life علامة تهتم بأدوات التخطيط الورقية التي تساعدك على تنظيم جوانب حياتك والعودة إلى ما يهمك."
+        description="صَحِيفَة علامة تهتم بأدوات التخطيط الورقية التي تساعدك على تنظيم جوانب حياتك والعودة إلى ما يهمك."
       />
       <AboutContent/>
     </main>

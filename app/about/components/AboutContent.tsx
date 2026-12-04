@@ -11,9 +11,9 @@ export function AboutContent() {
         <SectionHeading
           className="mb-0"
           eyebrow="قصتنا"
-          title="لماذا بدأت LUMA Life؟"
+          title="لماذا بدأت صَحِيفَة؟"
         />
-        <p className="mb-0 border-t-2 border-gold pt-4 leading-8 text-grey md:border-s-2 md:border-t-0 md:ps-6 md:pt-0">
+        <p className="mb-0 border-t-2 border-primary pt-4 leading-8 text-foreground md:border-s-2 md:border-t-0 md:ps-6 md:pt-0">
           {company.purpose}
         </p>
       </section>

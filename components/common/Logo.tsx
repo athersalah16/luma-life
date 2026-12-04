@@ -7,15 +7,15 @@ type LogoProps = {
 export function Logo({ compact = false }: LogoProps) {
   return (
     <Image
-      src="/icon.png"
-      alt="LUMA Life — خطّط، ركّز، انمُ"
-      width={compact ? 72 : 112}
-      height={compact ? 72 : 112}
+      src="/sahifa_logo.png"
+      alt="صَحِيفَة | SAHEEFA"
+      width={compact ? 168 : 480}
+      height={compact ? 66 : 188}
       priority
       className={
         compact
-          ? "size-14 object-contain sm:size-18"
-          : "size-28 rounded-lg object-contain"
+          ? "h-10 w-auto object-contain sm:h-12"
+          : "h-auto w-full object-contain"
       }
     />
   );

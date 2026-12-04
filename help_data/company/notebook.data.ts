@@ -1,5 +1,5 @@
 export const notebook = {
-  name: "دفتر LUMA Life",
+  name: "دفتر صَحِيفَة",
   duration: "90 يوماً",
   description:
     "دفتر ورقي يساعدك على التخطيط لمجموعة من جوانب حياتك ومراجعة يومك بتوازن.",

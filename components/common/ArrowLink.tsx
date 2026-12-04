@@ -16,8 +16,8 @@ export function ArrowLink({
     <Link
       href={href}
       className={cn(
-        "group inline-flex min-h-12 items-center justify-center gap-4 rounded-pill border border-navy bg-navy px-6 py-3 font-semibold text-paper transition duration-150 hover:-translate-y-0.5 hover:shadow-card",
-        secondary && "border-transparent bg-transparent text-navy hover:bg-mist hover:shadow-none",
+        "group inline-flex min-h-12 items-center justify-center gap-4 rounded-md border border-primary bg-primary px-6 py-3 font-semibold text-primary-foreground transition duration-200 hover:-translate-y-0.5 hover:border-primary-light hover:bg-primary-light",
+        secondary && "border-border-gold bg-transparent text-foreground hover:border-primary hover:bg-surface hover:shadow-none",
       )}
     >
       {children}

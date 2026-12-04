@@ -3,20 +3,16 @@ import { SectionHeading } from "@/components/common/SectionHeading";
 
 export function GuideOverview() {
   return (
-    <section className="bg-mist py-16 md:py-28">
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[0.6fr_1.4fr] md:gap-12">
-        <div className="mx-auto grid aspect-square w-40 content-center justify-items-center rounded-full border border-light text-navy sm:w-56" aria-hidden="true">
-          <span className="text-lg text-royal">دليل</span>
-          <strong className="font-display text-4xl">كامل</strong>
-        </div>
-        <div>
+    <section className="border-t border-border-gold/20 bg-background-secondary py-16 md:py-28">
+      <div className="mx-auto w-full max-w-6xl px-4 sm:px-5">
+        <div className="max-w-3xl">
           <SectionHeading
             className="mb-5"
-            eyebrow="دليلك في أي وقت"
-            title="ابدأ من هنا، وارجع متى احتجت."
-            description="إرشادات عملية للتعرّف على أقسام الدفتر والتخطيط اليومي وفهم لوحة النقاط."
+            eyebrow="دليل الاستخدام"
+            title="دليلك في أي وقت"
+            description="ابدأ من هنا، وارجع متى احتجت."
           />
-          <ArrowLink href="/qr-guide">اقرأ دليل الاستخدام</ArrowLink>
+          <ArrowLink href="/qr-guide">اقرأ الدليل</ArrowLink>
         </div>
       </div>
     </section>

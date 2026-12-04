@@ -9,7 +9,7 @@ import { resourceCategories } from "@/help_data/qr-guide/resources.data";
 export const metadata: Metadata = {
   title: "الدليل الرقمي",
   description:
-    "دليل موارد رقمية اختيارية تساعدك على ممارسة ما تخطط له مع إبقاء دفتر LUMA Life أداتك الأساسية للتخطيط.",
+    "دليل موارد رقمية اختيارية تساعدك على ممارسة ما تخطط له مع إبقاء دفتر صَحِيفَة أداتك الأساسية للتخطيط.",
 };
 
 export default function GuidePage() {

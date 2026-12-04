@@ -2,30 +2,36 @@ export const scoreboardCategories = [
   {
     name: "العبادة",
     englishName: "Worship",
-    points: 40,
+    points: 1,
     description: "مساحة للالتزامات والعبادات.",
   },
   {
     name: "الدراسة والعمل",
     englishName: "Study and Work",
-    points: 30,
+    points: 1,
     description: "مساحة للدراسة والعمل والتركيز.",
   },
   {
     name: "الحركة",
     englishName: "Move",
-    points: 15,
+    points: 1,
     description: "مساحة للنشاط البدني والحركة.",
   },
   {
     name: "القراءة",
     englishName: "Read",
-    points: 15,
+    points: 1,
     description: "مساحة للقراءة.",
+  },
+  {
+    name: "التواصل الاجتماعي",
+    englishName: "Social Connection",
+    points: 1,
+    description: "للتواصل وتعزيز الصلات بالآخرين.",
   },
 ] as const;
 
-export const maximumDailyScore = 100;
+export const maximumDailyScore = 5;
 
 export const scoreboardGuidance = [
   "النقاط مرجع للتخطيط ومراجعة اليوم، وليست حكماً على قيمة الشخص.",
